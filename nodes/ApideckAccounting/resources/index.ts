@@ -1,0 +1,13 @@
+export { billsDescription } from './bills';
+export { companyInfoDescription } from './company-info';
+export { creditNotesDescription } from './credit-notes';
+export { customersDescription } from './customers';
+export { invoicesDescription } from './invoices';
+export { invoiceItemsDescription } from './invoice-items';
+export { ledgerAccountsDescription } from './ledger-accounts';
+export { paymentsDescription } from './payments';
+export { suppliersDescription } from './suppliers';
+export { taxRatesDescription } from './tax-rates';
+export { balanceSheetDescription } from './balance-sheet';
+export { profitAndLossDescription } from './profit-and-loss';
+export { journalEntriesDescription } from './journal-entries';
