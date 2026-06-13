@@ -14,32 +14,32 @@ import { profitAndLossDescription } from './resources/profit-and-loss';
 import { journalEntriesDescription } from './resources/journal-entries';
 
 export class ApideckAccounting implements INodeType {
-	description: INodeTypeDescription = {
-		displayName: 'Apideck Accounting',
-		name: 'N8nDevApideckAccounting',
-		icon: { light: 'file:./apideck-accounting.png', dark: 'file:./apideck-accounting.dark.png' },
-		group: ['input'],
-		version: 1,
-		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Welcome to the Accounting API.',
-		defaults: { name: 'Apideck Accounting' },
-		usableAsTool: true,
-		inputs: [NodeConnectionTypes.Main],
-		outputs: [NodeConnectionTypes.Main],
-		credentials: [
-			{
-				name: 'N8nDevApideckAccountingApi',
-				required: true,
-			},
-		],
-		requestDefaults: {
-			baseURL: '={{\$credentials.url}}',
-			headers: {
-				Accept: 'application/json',
-				'Content-Type': 'application/json',
-			},
-		},
-		properties: [
+        description: INodeTypeDescription = {
+                displayName: 'Apideck Accounting',
+                name: 'N8nDevApideckAccounting',
+                icon: { light: 'file:./apideck-accounting.png', dark: 'file:./apideck-accounting.dark.png' },
+                group: ['input'],
+                version: 1,
+                subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
+                description: 'Welcome to the Accounting API.',
+                defaults: { name: 'Apideck Accounting' },
+                usableAsTool: true,
+                inputs: [NodeConnectionTypes.Main],
+                outputs: [NodeConnectionTypes.Main],
+                credentials: [
+                        {
+                                name: 'N8nDevApideckAccountingApi',
+                                required: true,
+                        },
+                ],
+                requestDefaults: {
+                        baseURL: '={{\$credentials.url}}',
+                        headers: {
+                                Accept: 'application/json',
+                                'Content-Type': 'application/json',
+                        },
+                },
+                properties: [
 		{
 			"displayName": "Resource",
 			"name": "resource",
@@ -127,6 +127,6 @@ export class ApideckAccounting implements INodeType {
 		...balanceSheetDescription,
 		...profitAndLossDescription,
 		...journalEntriesDescription
-		],
-	};
+                ],
+        };
 }
